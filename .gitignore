@@ -1,0 +1,137 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# ===== NEW ADDITIONS FOR SECURITY =====
+
+# Environment variables (contains sensitive tokens)
+.env
+*.env
+.env.*
+!.env.example
+
+# Firebase configuration (contains API keys)
+**/android/app/google-services.json
+**/ios/Runner/GoogleService-Info.plist
+**/macos/Runner/GoogleService-Info.plist
+**/firebase_options.dart
+
+# Media Link Generator tokens (if stored elsewhere)
+*media_link_token*
+*mlg_token*
+
+# Keys and certificates
+*.key
+*.pem
+*.p12
+*.jks
+*.keystore
+*_key.json
+*-secret.json
+
+# API keys and secrets
+*api_key*
+*secret*
+*password*
+*credential*
+*private*
+
+# ===== EXISTING ADDITIONS FOR BETTER PRACTICE =====
+
+# VS Code (optional - uncomment if you want to ignore)
+# .vscode/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+
+# Logs
+*.log
+
+# Debug files
+*.lck
+*.lock
+
+# Coverage reports
+coverage/
+*.lcov
+
+# IDE specific
+*.swp
+*.swo
+*~
+
+# Firebase CLI
+.firebase/
+firebase-debug.log
+
+# Flutter specific
+*.aab
+*.apk
+*.ipa
+*.dSYM.zip
+*.dart_tool/
+
+# Web specific
+/build/web/
+.dart_tool/build/
+
+# Example .env file (keep this one - it's safe to commit)
+!.env.example
